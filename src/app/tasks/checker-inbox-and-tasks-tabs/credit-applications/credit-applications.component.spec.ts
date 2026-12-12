@@ -207,7 +207,11 @@ describe('CreditApplicationsComponent', () => {
               routeConfig: { path: routePath },
               data: {
                 title:
-                  routePath === 'credit' ? 'Credit' : routePath === 'mass-rejection' ? 'Mass Rejection' : 'Requests'
+                  routePath === 'credit'
+                    ? 'Credit'
+                    : routePath === 'mass-rejection'
+                      ? 'labels.heading.Mass Rejection'
+                      : 'labels.inputs.Requests'
               }
             }
           }
